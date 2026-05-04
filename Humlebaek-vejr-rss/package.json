@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node api/rss.js"
+  },
+  "dependencies": {
+    "express": "latest"
+  }
+}
